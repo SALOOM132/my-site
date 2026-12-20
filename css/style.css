@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f7fa;
+    color: #111827;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    font-weight: 400;
+}
+
+a {
+    color: #1a6d8a;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 2px solid #1a6d8a;
+    outline-offset: 2px;
+}
+
+/*  HEADER    */
+
+.site-header {
+    background-color: #1e2a44;
+    color: #eef0f5;
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 32px;
+}
+
+.brand {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1;
+    font-weight: 500;
+}
+
+.brand a {
+    display: block;
+    padding: 8px 0;
+    color: #eef0f5;
+    text-decoration: none;
+}
+
+.site-header .brand a:focus-visible, .site-header nav a:focus-visible {
+    outline-color: #eef0f5;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+
+nav a {
+    display: block;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: #a3adc2;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #eef0f5;
+    background-color: rgba(238, 240, 245, 0.08);
+}
+
+nav a[aria-current="page"] {
+    color: #eef0f5;
+    background-color: rgba(238, 240, 245, 0.12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/*  MAIN    */
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 64px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 64px 32px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: 64px;
+}
+
+.hero h2 {
+    max-width: 14em;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: clamp(40px, 5.6vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    font-weight: 400;
+}
+
+.lead {
+    max-width: 36rem;
+    margin: 24px 0 0;
+    color: #4b5565;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.profile {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    justify-self: end;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 1px solid rgba(17, 24, 39, 0.1);
+    background-color: #eceff4;
+}
+
+/*  SOCIAL  */
+
+.social {
+    max-width: 640px;
+}
+
+.social h3 {
+    margin-bottom: 8px;
+    color: #4b5565;
+    font-family: 'IBM Plex Sans', Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.social ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+.social li {
+    border-bottom: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+.social a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 44px;
+    padding: 0 8px;
+    border-radius: 8px;
+    color: #111827;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.social a:hover {
+    background-color: #eceff4;
+}
+
+.handle {
+    color: #6b7487;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.social a:hover .handle {
+    color: #1a6d8a;
+}
+
+footer {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 24px 32px;
+    border-top: 1px solid rgba(17, 24, 39, 0.1);
+    color: #6b7487;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/*  TABLET & BELOW    */
+
+@media (max-width: 960px) {
+    main {
+        justify-content: flex-start;
+        gap: 48px;
+        padding: 48px 24px;
+    }
+
+    .bar {
+        padding: 8px 24px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .profile {
+        justify-self: start;
+        max-width: 280px;
+    }
+
+    footer {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .lead {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .handle {
+        display: none;
+    }
+}
