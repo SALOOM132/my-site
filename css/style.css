@@ -318,26 +318,6 @@ figcaption {
     padding: 4px 0;
 }
 
-.levels {
-    max-width: 480px;
-}
-
-.levels p {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    margin: 0 0 12px;
-}
-
-.levels label {
-    width: 120px;
-}
-
-meter {
-    flex: 1;
-    height: 8px;
-}
-
 /*  INTERNSHIPS PAGE */
 
 .experiences {
@@ -377,6 +357,59 @@ meter {
     left: 0;
     color: #4b5565;
     font-weight: 500;
+}
+
+/*  EVENTS PAGE */
+
+.events {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    max-width: 900px;
+}
+
+.events article {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+.events h3 {
+    order: 1;
+    flex-basis: 100%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    font-weight: 400;
+}
+
+.events p {
+    order: 2;
+    flex-basis: 100%;
+    max-width: 36rem;
+    margin: 0 0 8px;
+    color: #4b5565;
+}
+
+.events figure {
+    order: 3;
+}
+
+figure video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid rgba(17, 24, 39, 0.1);
+    background-color: #111827;
+}
+
+.events img, .events video {
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
 }
 
 /*  TABLET & PHONE    */
