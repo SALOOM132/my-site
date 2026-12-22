@@ -338,6 +338,47 @@ meter {
     height: 8px;
 }
 
+/*  INTERNSHIPS PAGE */
+
+.experiences {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    max-width: 800px;
+}
+
+.experiences article {
+    padding-top: 24px;
+    border-top: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+.experiences h3 {
+    margin-top: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    font-weight: 400;
+}
+
+.experiences ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.experiences li {
+    position: relative;
+    padding: 6px 0 6px 128px;
+}
+
+.experiences strong {
+    position: absolute;
+    left: 0;
+    color: #4b5565;
+    font-weight: 500;
+}
+
 /*  TABLET & PHONE    */
 
 @media (max-width: 960px) {
@@ -379,4 +420,18 @@ meter {
     .handle {
         display: none;
     }
+
+    .experiences li {
+        padding-left: 0;
+    }
+
+    .experiences strong {
+        position: static;
+        display: block;
+    }
+
+    .page-intro h2 {
+        font-size: 36px;
+    }
+
 }
