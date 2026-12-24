@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Contact - Aslam Ghorbel</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -58,6 +58,50 @@
     </header>
 
     <main>
+
+        <section class="page-intro">
+
+            <h2>
+                Contact
+            </h2>
+
+            <p class="lead">
+                Have a question or a project in mind? Send me a message.
+            </p>
+
+        </section>
+
+        <section>
+
+            <form id="contact-form" action="mailto:aslamghorbel27@gmail.com" method="post" enctype="text/plain">
+
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" required>
+
+                <label for="email">Your email</label>
+                <input type="email" name="email" id="email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
+
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="6" required></textarea>
+
+                <div class="form-buttons">
+
+                    <button type="submit">
+                        Send message
+                    </button>
+
+                    <button type="reset">
+                        Clear
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
 
     </main>
 

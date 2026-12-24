@@ -549,7 +549,7 @@ input[type="radio"] {
     accent-color: #1a6d8a;
 }
 
-.quiz-buttons {
+.form-buttons {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
@@ -630,6 +630,50 @@ button[type="submit"]:hover {
 #result .wrong::before {
     content: "Missed";
     color: #b42318;
+}
+
+/*  CONTACT PAGE    */
+
+#contact-form {
+    max-width: 560px;
+}
+
+#contact-form label {
+    display: block;
+    margin-bottom: 4px;
+    color: #4b5565;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+#contact-form input, #contact-form textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px 12px;
+    border: 1px solid #8590a3;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #111827;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+#contact-form input {
+    height: 44px;
+}
+
+#contact-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#contact-form input:focus-visible, #contact-form textarea:focus-visible {
+    outline: 2px solid #1a6d8a;
+    outline-offset: 2px;
+    border-color: #1a6d8a;
 }
 
 /*  TABLET & PHONE    */
