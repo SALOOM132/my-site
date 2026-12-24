@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz</title>
+    <title>Quiz - Aslam Ghorbel</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -59,11 +59,142 @@
 
     <main>
 
+        <section class="page-intro">
+
+            <h2>
+                Quiz
+            </h2>
+
+            <p class="lead">
+                How well do you know me? Answer the 12 questions, then validate to see your score.
+            </p>
+
+        </section>
+
+        <section>
+
+            <form id="quiz-form">
+
+                <fieldset>
+                    <legend>1. Which company did Aslam do his Power BI internship at?</legend>
+                    <label><input type="radio" name="q1" value="a"> ASM</label>
+                    <label><input type="radio" name="q1" value="b"> Clinisys</label>
+                    <label><input type="radio" name="q1" value="c"> Microsoft</label>
+                    <label><input type="radio" name="q1" value="d"> ISIMS</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. What is the name of his unit converter app?</legend>
+                    <label><input type="radio" name="q2" value="a"> Convertly</label>
+                    <label><input type="radio" name="q2" value="b"> MetricGo</label>
+                    <label><input type="radio" name="q2" value="c"> Unitify</label>
+                    <label><input type="radio" name="q2" value="d"> UnitPro</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Where was the DX Hackathon held?</legend>
+                    <label><input type="radio" name="q3" value="a"> Sousse</label>
+                    <label><input type="radio" name="q3" value="b"> IIT Sfax</label>
+                    <label><input type="radio" name="q3" value="c"> Tunis</label>
+                    <label><input type="radio" name="q3" value="d"> Gabès</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. In which city was the NMTC camp in December 2023?</legend>
+                    <label><input type="radio" name="q4" value="a"> Sfax</label>
+                    <label><input type="radio" name="q4" value="b"> Hammamet</label>
+                    <label><input type="radio" name="q4" value="c"> Monastir</label>
+                    <label><input type="radio" name="q4" value="d"> Sousse</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>5. Which front-end framework did he use for the CRM?</legend>
+                    <label><input type="radio" name="q5" value="a"> Angular</label>
+                    <label><input type="radio" name="q5" value="b"> React</label>
+                    <label><input type="radio" name="q5" value="c"> Vue</label>
+                    <label><input type="radio" name="q5" value="d"> Svelte</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>6. Which baccalaureate did he pass?</legend>
+                    <label><input type="radio" name="q6" value="a"> Economics</label>
+                    <label><input type="radio" name="q6" value="b"> Sciences</label>
+                    <label><input type="radio" name="q6" value="c"> Mathematics</label>
+                    <label><input type="radio" name="q6" value="d"> Computer Science</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>7. In which year was he born?</legend>
+                    <label><input type="radio" name="q7" value="a"> 2002</label>
+                    <label><input type="radio" name="q7" value="b"> 2003</label>
+                    <label><input type="radio" name="q7" value="c"> 2004</label>
+                    <label><input type="radio" name="q7" value="d"> 2005</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>8. Which of these sports does he hate?</legend>
+                    <label><input type="radio" name="q8" value="a"> Basketball</label>
+                    <label><input type="radio" name="q8" value="b"> Swimming</label>
+                    <label><input type="radio" name="q8" value="c"> Football</label>
+                    <label><input type="radio" name="q8" value="d"> Weight lifting</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>9. What is his favorite video game series?</legend>
+                    <label><input type="radio" name="q9" value="a"> Resident Evil</label>
+                    <label><input type="radio" name="q9" value="b"> Dying Light</label>
+                    <label><input type="radio" name="q9" value="c"> The Last of Us</label>
+                    <label><input type="radio" name="q9" value="d"> Left 4 Dead</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>10. Which music genres does he like?</legend>
+                    <label><input type="radio" name="q10" value="a"> Jazz, classical and opera</label>
+                    <label><input type="radio" name="q10" value="b"> Pop, rock and rap</label>
+                    <label><input type="radio" name="q10" value="c"> Country, folk and blues</label>
+                    <label><input type="radio" name="q10" value="d"> Reggae and salsa</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>11. Which of these artists is one of his favorites?</legend>
+                    <label><input type="radio" name="q11" value="a"> Skillet</label>
+                    <label><input type="radio" name="q11" value="b"> Mozart</label>
+                    <label><input type="radio" name="q11" value="c"> Vivaldi</label>
+                    <label><input type="radio" name="q11" value="d"> Chopin</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>12. What was the name of his Pekingese dog?</legend>
+                    <label><input type="radio" name="q12" value="a"> Rex</label>
+                    <label><input type="radio" name="q12" value="b"> Luna</label>
+                    <label><input type="radio" name="q12" value="c"> Max</label>
+                    <label><input type="radio" name="q12" value="d"> Pika</label>
+                </fieldset>
+
+                <div class="quiz-buttons">
+
+                    <button type="submit">
+                        Validate
+                    </button>
+
+                    <button type="reset" id="reset-button">
+                        Start over
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <section id="result" aria-live="polite"></section>
+
     </main>
 
     <footer>
         <p>&copy; 2026 Aslam Ghorbel</p>
     </footer>
+
+    <script src="../js/quiz.js"></script>
 
 </body>
 </html>

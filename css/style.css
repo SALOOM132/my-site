@@ -514,6 +514,124 @@ figure video {
     letter-spacing: -0.01em;
 }
 
+/*  QUIZ PAGE   */
+
+#quiz-form, #result {
+    max-width: 640px;
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 24px 0;
+    border: none;
+    border-top: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+legend {
+    padding: 0;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 40px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #1a6d8a;
+}
+
+.quiz-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+button {
+    height: 44px;
+    padding: 0 24px;
+    border: 1px solid rgba(17, 24, 39, 0.1);
+    border-radius: 8px;
+    background-color: transparent;
+    color: #111827;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 150ms ease;
+}
+
+button:hover {
+    background-color: #eceff4;
+}
+
+button[type="submit"] {
+    border-color: #1a6d8a;
+    background-color: #1a6d8a;
+    color: #ffffff;
+}
+
+button[type="submit"]:hover {
+    border-color: #155a73;
+    background-color: #155a73;
+}
+
+#result:empty {
+    display: none;
+}
+
+#result h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    font-weight: 400;
+}
+
+#result p {
+    margin: 8px 0 24px;
+    color: #4b5565;
+}
+
+#result ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+#result li {
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(17, 24, 39, 0.1);
+}
+
+#result li::before {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#result .correct::before {
+    content: "Correct";
+    color: #1a6d8a;
+}
+
+#result .wrong::before {
+    content: "Missed";
+    color: #b42318;
+}
+
 /*  TABLET & PHONE    */
 
 @media (max-width: 960px) {
