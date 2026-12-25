@@ -676,6 +676,39 @@ button[type="submit"]:hover {
     border-color: #1a6d8a;
 }
 
+/*  TESTIMONIAL PAGE    */
+
+.testimonial article {
+    max-width: 640px;
+}
+
+.testimonial blockquote {
+    margin: 0 0 32px;
+}
+
+.testimonial blockquote p {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 32px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+}
+
+.testimonial article > p {
+    margin: 0 0 16px;
+    color: #4b5565;
+    font-size: 17px;
+    line-height: 28px;
+}
+
+.testimonial footer {
+    max-width: none;
+    margin: 32px 0 0;
+    padding: 16px 0 0;
+    color: #4b5565;
+    font-size: 14px;
+}
+
 /*  TABLET & PHONE    */
 
 @media (max-width: 960px) {
